@@ -52,7 +52,11 @@ Players are scored on:
 | 5 | Beat this furnace | Medium | To build a intermediate furnace with less bricks |
 | 6 | Looks like an furnace | Hard | To build a furnace to reach high temperature |
 | 7 | Godfather of furnaces | Very hard | To build a furnace to reach highest temperature |
-
+| 8 | Shop might really help | Medium | To build a furnace with bought items |
+| 9 | Godfather of furnaces | Very hard | To build a furnace to reach highest temperature |
+| 10 | Godfather of furnaces | Very hard | To build a furnace to reach highest temperature |
+| 11 | Godfather of furnaces | Very hard | To build a furnace to reach highest temperature |
+| 12 | Godfather of furnaces | Very hard | To build a furnace to reach highest temperature |
 
 ---
 
