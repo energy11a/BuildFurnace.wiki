@@ -44,8 +44,12 @@ Players are scored on:
 
 | Level | Name | Difficulty | Key Challenge |
 |-------|------|-------------|----------------|
-| 1 | First Flame | Easy | Learn basic furnace setup |
-| ... | ... | ... | ... |
+| 1/tutorial | First Flame | Easy | Learn basic furnace setup |
+| 2 | Introducing new brick | Easy | Learn basic furnace setup |
+| 3 | Where is half of my bricks? | Easy | Using only cut half bricks |
+| 4 | Introducing new bricks | Medium | Learning intermediate furnace setup |
+| 5 | Looks like an furnace | Hardd | To build a furnace to reach high temperature |
+
 
 ---
 
