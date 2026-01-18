@@ -36,7 +36,7 @@ Players are scored on:
 | **Blueprint System** | Drag-and-drop interface for designing furnace layouts |
 | **Temperature Simulation** | Realistic heat transfer and cooling balance |
 | **Upgrades** | Unlock advanced parts as you progress |
-| **Challenges** | Timed missions and material restrictions |
+| **Challenges** | Heat missions and material restrictions |
 
 ---
 
@@ -48,7 +48,9 @@ Players are scored on:
 | 2 | Introducing new brick | Easy | Learn basic furnace setup |
 | 3 | Where is half of my bricks? | Easy | Using only cut half bricks |
 | 4 | Introducing new bricks | Medium | Learning intermediate furnace setup |
-| 5 | Looks like an furnace | Hardd | To build a furnace to reach high temperature |
+| 5 | Beat this furnace | Medium | To build a intermediate furnace with less bricks |
+| 6 | Looks like an furnace | Hard | To build a furnace to reach high temperature |
+| 7 | Godfather of furnaces | Very hard | To build a furnace to reach highest temperature |
 
 
 ---
@@ -72,7 +74,6 @@ The goal is to combine realism in physics with satisfying gameplay progression.
 
 - **Engine:** Unity
 - **Language:** C#
-- **Art Style:** 
 - **Physics System:** Custom heat-transfer simulation  
 
 ---
