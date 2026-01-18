@@ -37,6 +37,7 @@ Players are scored on:
 | **Temperature Simulation** | Realistic heat transfer and cooling balance |
 | **Upgrades** | Unlock advanced parts as you progress |
 | **Challenges** | Heat missions and material restrictions |
+| **Shop** | Buy different bricks to help you progress through levels |
 
 ---
 
