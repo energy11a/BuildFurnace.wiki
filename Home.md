@@ -54,9 +54,13 @@ Players are scored on:
 | 7 | Godfather of furnaces | Very hard | To build a furnace to reach highest temperature |
 | 8 | Shop might really help | Medium | To build a furnace with bought items |
 | 9 | Godfather of furnaces | Very hard | To build a furnace to reach highest temperature |
-| 10 | Godfather of furnaces | Very hard | To build a furnace to reach highest temperature |
-| 11 | Godfather of furnaces | Very hard | To build a furnace to reach highest temperature |
-| 12 | Godfather of furnaces | Very hard | To build a furnace to reach highest temperature |
+| 10 | Try to beat this | Very hard | To build a furnace to reach highest temperature |
+| 11 | Hard to beat | Very hard | To build a furnace to reach highest temperature |
+| 12 | Can you beat this? | Very hard | To build a furnace to reach highest temperature |
+| 13 | How are you still alive? | Very hard | To build a furnace to reach highest temperature |
+| 14 | Hello, why is the bricklayer still here | Very hard | To build a furnace to reach highest temperature |
+| 15 | Hello? | Very hard | To build a furnace to reach highest temperature |
+| 16 | We think we should get rid of him, he good | Very hard | To build a furnace to reach highest temperature |
 
 ---
 
